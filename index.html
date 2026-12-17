@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>SilkStack Image Browser — Local AI Image Viewer for ComfyUI</title>
-  <meta name="description" content="Free, offline AI image viewer and organizer for ComfyUI and Stable Diffusion. Search by prompt or meaning, auto-tag and stack similar images — all local.">
-  <meta name="keywords" content="ai image viewer, image viewer for ai images, comfyui image viewer, stable diffusion image viewer, ai image organizer, local image gallery, offline image viewer, ai art browser, search ai images by prompt, semantic image search, ai image auto tagging, thumbnail grid, free open source image viewer">
+  <meta name="description" content="Free, offline AI image viewer and organizer for ComfyUI and Stable Diffusion. Search by prompt or meaning, auto-tag, stack, compare and caption — all local.">
+  <meta name="keywords" content="ai image viewer, image viewer for ai images, comfyui image viewer, stable diffusion image viewer, ai image organizer, local image gallery, offline image viewer, ai art browser, search ai images by prompt, semantic image search, ai image auto tagging, ai image albums, image compare, lora caption generator, thumbnail grid, free open source image viewer">
   <meta name="theme-color" content="#eef2f9">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
   <meta name="author" content="Saravana (skkut)">
@@ -17,20 +17,20 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="SilkStack Image Browser">
   <meta property="og:title" content="SilkStack Image Browser — Local AI Image Viewer for ComfyUI">
-  <meta property="og:description" content="A free, offline AI image viewer and organizer. Browse ComfyUI and Stable Diffusion images, search by prompt or meaning, auto-tag them with a local LLM and stack near-identical generations — no cloud.">
+  <meta property="og:description" content="A free, offline AI image viewer and organizer. Browse ComfyUI and Stable Diffusion images, search by prompt or meaning, auto-tag them with a local LLM, stack near-identical generations and curate them into albums and Lenses — no cloud.">
   <meta property="og:url" content="https://skkut.github.io/silkstack/">
-  <meta property="og:image" content="https://skkut.github.io/silkstack/assets/ai-semantic-search.jpg">
+  <meta property="og:image" content="https://skkut.github.io/silkstack/assets/og-preview.jpg">
   <meta property="og:image:type" content="image/jpeg">
-  <meta property="og:image:width" content="2048">
-  <meta property="og:image:height" content="1102">
-  <meta property="og:image:alt" content="SilkStack AI image viewer showing local semantic search and the AI intelligence panel">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="900">
+  <meta property="og:image:alt" content="SilkStack Image Browser showing a thumbnail grid of AI-generated images with similarity stack badges">
   <meta property="og:locale" content="en_US">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="SilkStack Image Browser — Local AI Image Viewer for ComfyUI">
-  <meta name="twitter:description" content="A free, offline AI image viewer and organizer. Browse ComfyUI and Stable Diffusion images, search by prompt or meaning, auto-tag them with a local LLM and stack near-identical generations — no cloud.">
-  <meta name="twitter:image" content="https://skkut.github.io/silkstack/assets/ai-semantic-search.jpg">
-  <meta name="twitter:image:alt" content="SilkStack AI image viewer showing local semantic search and the AI intelligence panel">
+  <meta name="twitter:description" content="A free, offline AI image viewer and organizer. Browse ComfyUI and Stable Diffusion images, search by prompt or meaning, auto-tag them with a local LLM, stack near-identical generations and curate them into albums and Lenses — no cloud.">
+  <meta name="twitter:image" content="https://skkut.github.io/silkstack/assets/og-preview.jpg">
+  <meta name="twitter:image:alt" content="SilkStack Image Browser showing a thumbnail grid of AI-generated images with similarity stack badges">
 
   <script type="application/ld+json">
   {
@@ -38,18 +38,18 @@
     "@type": "SoftwareApplication",
     "name": "SilkStack Image Browser",
     "alternateName": "SilkStack",
-    "description": "A local image viewer, browser and organizer for AI-generated images with on-device AI: semantic search by meaning, LLM auto-tagging and similarity stacks. Reads prompt, model, seed and workflow metadata out of ComfyUI, Stable Diffusion (Automatic1111 / Forge / Fooocus / SD.Next), InvokeAI, Midjourney and other AI image files — entirely offline.",
+    "description": "A local image viewer, browser and organizer for AI-generated images with on-device AI: semantic search by meaning, LLM auto-tagging, similarity stacks, Albums, Lenses, Image Compare and a LoRA caption generator. Reads prompt, model, base model, seed and workflow metadata out of ComfyUI, Stable Diffusion (Automatic1111 / Forge / Fooocus / SD.Next), InvokeAI, Midjourney and other AI image files — entirely offline.",
     "url": "https://skkut.github.io/silkstack/",
     "applicationCategory": "MultimediaApplication",
     "applicationSubCategory": "AI image viewer and organizer",
     "operatingSystem": "Windows, macOS, Linux",
-    "softwareVersion": "2.3.0",
+    "softwareVersion": "2.6.0",
     "softwareRequirements": "Electron desktop app; a WebGPU-capable GPU for local AI features",
     "license": "https://www.mozilla.org/en-US/MPL/2.0/",
     "isAccessibleForFree": true,
     "downloadUrl": "https://github.com/skkut/SilkStack-Image-Browser/releases",
     "softwareHelp": "https://github.com/skkut/SilkStack-Image-Browser/tree/main/docs",
-    "keywords": "AI image viewer, image browser for AI images, ComfyUI image viewer, Stable Diffusion image viewer, AI image organizer, local image gallery, offline image viewer, search AI images by prompt, semantic image search, AI image auto-tagging, thumbnail grid, free open-source desktop image viewer",
+    "keywords": "AI image viewer, image browser for AI images, ComfyUI image viewer, Stable Diffusion image viewer, AI image organizer, local image gallery, offline image viewer, search AI images by prompt, semantic image search, AI image auto-tagging, AI image albums, image compare, LoRA caption generator, thumbnail grid, free open-source desktop image viewer",
     "inLanguage": "en",
     "author": {
       "@type": "Person",
@@ -61,20 +61,31 @@
       "https://github.com/skkut/SilkStack-Image-Browser/releases"
     ],
     "screenshot": [
-      "https://skkut.github.io/silkstack/assets/ai-semantic-search.jpg",
-      "https://skkut.github.io/silkstack/assets/ai-similarity-stacks.jpg",
-      "https://skkut.github.io/silkstack/assets/screenshot-hero-grid.webp"
+      "https://skkut.github.io/silkstack/assets/library.webp",
+      "https://skkut.github.io/silkstack/assets/semantic-search.webp",
+      "https://skkut.github.io/silkstack/assets/stack-view-highlight.webp",
+      "https://skkut.github.io/silkstack/assets/albums-overview.webp",
+      "https://skkut.github.io/silkstack/assets/lens.webp",
+      "https://skkut.github.io/silkstack/assets/compare-side-by-side-full.webp",
+      "https://skkut.github.io/silkstack/assets/lora-captions.webp"
     ],
     "featureList": [
       "Local AI image viewer and organizer — browse AI-generated images entirely offline",
       "Semantic search — find images by meaning, not just keywords",
       "AI auto-tagging with a local LLM (up to 15 tags per image)",
       "Similarity stacks with vector grouping and prompt variation highlighting",
+      "Albums — hand-picked photo collections with collage covers, search, sorting and their own windows",
+      "Lenses — concept collections that fill themselves automatically from the semantic index",
+      "Image Compare — overlay wipe or side-by-side comparison with shared zoom and pan",
+      "LoRA caption generator — caption an album with a local vision model and export photo + .txt training datasets",
+      "Base model column and Models tab — the architecture of every checkpoint, cached locally with manual mappings",
       "Universal metadata parsing for ComfyUI, Stable Diffusion (Automatic1111 / Forge / Fooocus / SD.Next), InvokeAI, Midjourney, DALL·E 3, Firefly and more",
-      "Adaptive thumbnail grid with smooth scrolling for 100,000+ images",
+      "Adaptive thumbnail grid with smooth scrolling for 100,000+ images, with hover previews for video and GIF",
       "Indexes MP4, WEBM and GIF files alongside images, with playback and thumbnails",
       "Auto-watch folders and live indexing",
-      "Search by prompt, model, seed, steps, CFG and sampler — filter by aspect ratio, sort by date, name or relevance",
+      "Search by prompt, model, base model, seed, steps, CFG, sampler and megapixels — filter by aspect ratio, sort by date, name or relevance",
+      "Full image viewer with zoom, minimap, Ctrl+F in-prompt search, resizable metadata panel and compact window mode",
+      "Light, Dark and System themes",
       "Drag and drop images back into ComfyUI to reload their workflow",
       "Runs on Windows, macOS and Linux from a single free download",
       "100% local and offline — no accounts, no cloud, and your library never leaves your machine"
@@ -83,7 +94,7 @@
       "@type": "Offer",
       "price": "0",
       "priceCurrency": "USD",
-      "description": "The full image browser is free and open source (MPL-2.0). The optional local AI features are unlocked with a premium license — a monthly subscription with a 7-day free trial, or a one-time lifetime purchase."
+      "description": "The full image browser is free and open source (MPL-2.0). Premium unlocks the local AI features and tools — semantic search, auto-tagging, similarity stacks, Albums, Lenses, Image Compare and the LoRA caption generator — with a monthly subscription with a 7-day free trial, or a one-time lifetime purchase."
     }
   }
   </script>
@@ -120,6 +131,7 @@
         <a href="#about" class="nav-link">About</a>
         <a href="#features" class="nav-link">Features</a>
         <a href="#ai" class="nav-link">AI</a>
+        <a href="#collections" class="nav-link">Collections</a>
         <a href="#showcase" class="nav-link">Showcase</a>
         <a href="#premium" class="nav-link">Premium</a>
         <a href="#support" class="nav-link">Support</a>
@@ -139,6 +151,7 @@
       <a href="#about" class="mobile-link">About</a>
       <a href="#features" class="mobile-link">Features</a>
       <a href="#ai" class="mobile-link">AI features</a>
+      <a href="#collections" class="mobile-link">Collections</a>
       <a href="#showcase" class="mobile-link">Showcase</a>
       <a href="#premium" class="mobile-link">Premium</a>
       <a href="#support" class="mobile-link">Support</a>
@@ -165,7 +178,8 @@
           A free, local image viewer and organizer for AI-generated images — built for ComfyUI,
           Stable Diffusion and A1111 workflows. It reads the prompt, model, seed and workflow
           from your files, then adds on-device AI: semantic search, auto-tagging and similarity
-          stacks. No accounts. No cloud. Everything on your machine.
+          stacks, plus Albums, Lenses, Image Compare and LoRA captioning. No accounts. No cloud.
+          Everything on your machine.
         </p>
 
         <div class="hero-cta">
@@ -193,8 +207,8 @@
               <span class="appwin-title">SilkStack Image Browser</span>
             </div>
             <div class="appwin-body">
-              <img class="appwin-shot" src="assets/screenshot-hero-grid.webp" alt=""
-                   width="640" height="400" loading="lazy">
+              <img class="appwin-shot" src="assets/library.webp" alt=""
+                   width="2560" height="1440" loading="lazy">
               <div class="appwin-scan"></div>
             </div>
             <div class="appwin-chip"><i></i> SEMANTIC SEARCH · 12 relatives found</div>
@@ -211,6 +225,9 @@
           <span>SEMANTIC SEARCH</span><span class="tick-star">✦</span>
           <span>AI AUTO-TAGGING</span><span class="tick-star">✦</span>
           <span>SIMILARITY STACKS</span><span class="tick-star">✦</span>
+          <span>ALBUMS &amp; LENSES</span><span class="tick-star">✦</span>
+          <span>IMAGE COMPARE</span><span class="tick-star">✦</span>
+          <span>LORA CAPTIONS</span><span class="tick-star">✦</span>
           <span>DEEP METADATA ANALYSIS</span><span class="tick-star">✦</span>
           <span>100% LOCAL</span><span class="tick-star">✦</span>
           <span>BEAUTIFUL BY DESIGN</span><span class="tick-star">✦</span>
@@ -218,6 +235,9 @@
           <span>SEMANTIC SEARCH</span><span class="tick-star">✦</span>
           <span>AI AUTO-TAGGING</span><span class="tick-star">✦</span>
           <span>SIMILARITY STACKS</span><span class="tick-star">✦</span>
+          <span>ALBUMS &amp; LENSES</span><span class="tick-star">✦</span>
+          <span>IMAGE COMPARE</span><span class="tick-star">✦</span>
+          <span>LORA CAPTIONS</span><span class="tick-star">✦</span>
           <span>DEEP METADATA ANALYSIS</span><span class="tick-star">✦</span>
           <span>100% LOCAL</span><span class="tick-star">✦</span>
         </div>
@@ -244,17 +264,17 @@
 
       <div class="about-grid">
         <div class="about-visual reveal" data-parallax="0.06">
-          <div class="media-frame">
-            <a class="lightbox-trigger" href="assets/screenshot-gallery.webp" data-cap="The library — Adaptive Grid view" aria-label="Open screenshot in a lightbox">
+          <div class="media-frame frame-fit">
+            <a class="lightbox-trigger" href="assets/light-mode-sidebar-open.webp" data-cap="The library in light mode — filters sidebar open" aria-label="Open the library screenshot in a lightbox">
               <img
-                src="assets/screenshot-gallery.webp"
-                alt="SilkStack AI image viewer showing a thumbnail grid of AI-generated images with their metadata"
-                width="900" height="640" loading="lazy">
+                src="assets/light-mode-sidebar-open.webp"
+                alt="SilkStack AI image viewer in light mode showing a thumbnail grid of AI-generated images with the filters sidebar open for folders, models, base models and LoRAs"
+                width="2560" height="1440" loading="lazy">
             </a>
             <div class="frame-scan" aria-hidden="true"></div>
           </div>
           <div class="float-chip chip-a">🧠 Prompt · model · seed parsed</div>
-          <div class="float-chip chip-b">⚡ ~98% faster indexing</div>
+          <div class="float-chip chip-b">🧩 Base model &amp; LoRAs resolved</div>
           <div class="float-chip chip-c">🔒 100% local — zero cloud</div>
         </div>
 
@@ -269,8 +289,9 @@
           <ul class="about-list">
             <li><span class="li-marker">◈</span> Deep metadata parsing: ComfyUI, Stable Diffusion (A1111 / Forge / Fooocus / SD.Next), InvokeAI, SwarmUI, Midjourney, DALL·E 3, Firefly, DreamStudio, Draw Things</li>
             <li><span class="li-marker">◈</span> Automatic folder watching — new generations appear live while you wait</li>
-            <li><span class="li-marker">◈</span> Search by prompt text, model, steps, CFG, sampler, seed — then sort by date, name or relevance and filter by portrait / landscape / square</li>
-            <li><span class="li-marker">◈</span> Images, MP4 / WEBM video and animated GIFs, side by side in one thumbnail grid</li>
+            <li><span class="li-marker">◈</span> Search by prompt text, model, base model, steps, CFG, sampler, seed or megapixels — then sort by date, name or relevance and filter by portrait / landscape / square</li>
+            <li><span class="li-marker">◈</span> Images, MP4 / WEBM video and animated GIFs, side by side in one thumbnail grid — hover a video or GIF to preview it</li>
+            <li><span class="li-marker">◈</span> Light, Dark or System appearance, a collapsible filters sidebar with emoji folder icons, and file names you can keep on every card</li>
             <li><span class="li-marker">◈</span> Drag an image straight back into ComfyUI to reload its prompt and workflow</li>
           </ul>
           <div class="about-stats">
@@ -296,7 +317,7 @@
       <div class="section-head reveal">
         <p class="eyebrow">FEATURES</p>
         <h2 class="section-title">Everything your AI image<br><span class="grad-text">library has been missing</span></h2>
-        <p class="section-sub">Six things a local AI image viewer has to get right — hover them, they feel the way they should.</p>
+        <p class="section-sub">Nine things a local AI image viewer has to get right — hover them, they feel the way they should.</p>
       </div>
 
       <div class="features-grid">
@@ -306,7 +327,7 @@
             <svg viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg>
           </div>
           <h3>Universal Metadata</h3>
-          <p>Parses prompt, model, steps, CFG, sampler, seed and workflows from ComfyUI, Stable Diffusion (A1111, Forge, Fooocus), InvokeAI, Midjourney, DALL·E 3, Firefly and more — even from WebP.</p>
+          <p>Parses prompt, model, steps, CFG, sampler, seed and workflows from ComfyUI, Stable Diffusion (A1111, Forge, Fooocus, SD.Next), InvokeAI, Midjourney, DALL·E 3, Firefly and more — even from WebP.</p>
           <span class="card-tag">11+ TOOLS</span>
         </article>
 
@@ -316,8 +337,28 @@
             <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
           </div>
           <h3>Adaptive Grid</h3>
-          <p>A beautiful thumbnail grid that auto-adjusts to every image's aspect ratio, with buttery smooth scrolling — even when your folder holds 100,000 generations, videos and GIFs included.</p>
+          <p>A beautiful thumbnail grid that auto-adjusts to every image's aspect ratio, with buttery smooth scrolling — even when your folder holds 100,000 generations, videos and GIFs included. Hover a video or GIF to play a muted preview.</p>
           <span class="card-tag">SMOOTH-SCROLL</span>
+        </article>
+
+        <article class="tilt-card reveal" data-tilt>
+          <div class="card-glow" aria-hidden="true"></div>
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/><circle cx="7" cy="7" r="1"/><circle cx="7" cy="17" r="1"/><path d="M11 7h6M11 17h6"/></svg>
+          </div>
+          <h3>Base Models</h3>
+          <p>Every image carries the architecture behind its checkpoint — SD 1.5, SDXL 1.0, Pony, Flux.1 D, Krea 2 and more. Answers are looked up once per checkpoint and cached locally, the Models tab browses them as their own cards, and anything unknown can be mapped by hand in Settings → Base Models.</p>
+          <span class="card-tag">CHECKPOINT-AWARE</span>
+        </article>
+
+        <article class="tilt-card reveal" data-tilt>
+          <div class="card-glow" aria-hidden="true"></div>
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35M8 11h6m-3-3v6"/></svg>
+          </div>
+          <h3>Search &amp; Filters</h3>
+          <p>Find anything by prompt text, model, base model, steps, CFG, sampler, seed or megapixels — or switch on semantic search and find it by meaning. Filter by portrait, landscape or square; sort by date, name or relevance. Your full history, queried in a keystroke.</p>
+          <span class="card-tag">CTRL+K</span>
         </article>
 
         <article class="tilt-card reveal" data-tilt>
@@ -333,11 +374,21 @@
         <article class="tilt-card reveal" data-tilt>
           <div class="card-glow" aria-hidden="true"></div>
           <div class="card-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35M8 11h6m-3-3v6"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/><rect x="8" y="8" width="8" height="8" rx="1.5"/></svg>
           </div>
-          <h3>Search &amp; Filters</h3>
-          <p>Find anything by prompt text, model, steps, CFG, sampler or seed — or switch on semantic search and find it by meaning. Filter by portrait, landscape or square; sort by date, name or relevance. Your full history, queried in a keystroke.</p>
-          <span class="card-tag">CTRL+K</span>
+          <h3>Viewer &amp; Compact Mode</h3>
+          <p>Zoom with a draggable minimap, search inside any prompt with Ctrl+F, fold a resizable metadata panel in and out, and collapse the whole viewer into a compact window that shows nothing but the image. S, A, C and Enter handle the rest.</p>
+          <span class="card-tag">CTRL+F · FIT-WINDOW</span>
+        </article>
+
+        <article class="tilt-card reveal" data-tilt>
+          <div class="card-glow" aria-hidden="true"></div>
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          </div>
+          <h3>Themes &amp; Layout</h3>
+          <p>Choose Light, Dark or System appearance — the whole app follows it, from the viewer to native window chrome. The filters sidebar folds away into an icon rail, folders can wear emoji icons, and file names can stay on every card.</p>
+          <span class="card-tag">LIGHT · DARK · SYSTEM</span>
         </article>
 
         <article class="tilt-card reveal" data-tilt>
@@ -353,10 +404,10 @@
         <article class="tilt-card reveal" data-tilt>
           <div class="card-glow" aria-hidden="true"></div>
           <div class="card-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M3 11.5V5a2 2 0 012-2h6.5L21 12.5 12.5 21z"/><circle cx="7.6" cy="7.6" r="1.5"/></svg>
           </div>
           <h3>Tags &amp; Collections</h3>
-          <p>LLM auto-tags plus your own manual tags, similarity stacks that group near-identical and duplicate generations, collections, folders with emoji icons, and removable drives — including encrypted ones.</p>
+          <p>Manual tags and local LLM auto-tags, similarity stacks that group near-identical and duplicate generations, curated Albums, concept Lenses, removable drives and subfolder exclusions.</p>
           <span class="card-tag">LIBRARY-OS</span>
         </article>
       </div>
@@ -386,10 +437,10 @@
           <span class="fb-live"><span class="pulse-dot"></span> ON-DEVICE</span>
         </div>
         <div class="frame-screen frame-natural">
-          <a class="lightbox-trigger" href="assets/ai-semantic-search.jpg" data-cap="Semantic search — describe an image loosely, find the ones that mean the same thing" aria-label="Open the semantic search screenshot in a lightbox">
-            <img src="assets/ai-semantic-search.jpg"
-                 alt="SilkStack image viewer using local semantic search to find AI-generated images by meaning, with the AI intelligence panel visible"
-                 width="2048" height="1102" loading="lazy" decoding="async">
+          <a class="lightbox-trigger" href="assets/semantic-search.webp" data-cap="Semantic search — describe an image loosely, find the ones that mean the same thing" aria-label="Open the semantic search screenshot in a lightbox">
+            <img src="assets/semantic-search.webp"
+                 alt="SilkStack image viewer using local semantic search to find AI-generated images by meaning, with relevance-sorted results and sparkle badges"
+                 width="2560" height="1440" loading="lazy" decoding="async">
           </a>
         </div>
       </div>
@@ -431,10 +482,10 @@
       <div class="about-grid ai-block">
         <div class="about-visual reveal" data-parallax="0.05">
           <div class="media-frame frame-fit">
-            <a class="lightbox-trigger" href="assets/ai-similarity-stacks.jpg" data-cap="Prompt variation highlighting inside a similarity stack" aria-label="Open the similarity stack screenshot in a lightbox">
-              <img src="assets/ai-similarity-stacks.jpg"
-                   alt="A SilkStack similarity stack grouping near-duplicate AI generations from similar prompts, with the differing prompt words highlighted"
-                   width="2048" height="1102" loading="lazy" decoding="async">
+            <a class="lightbox-trigger" href="assets/stack-view-highlight.webp" data-cap="Prompt variation highlighting inside a similarity stack" aria-label="Open the similarity stack screenshot in a lightbox">
+              <img src="assets/stack-view-highlight.webp"
+                   alt="A SilkStack similarity stack grouping near-duplicate AI generations from similar prompts, with the differing prompt words highlighted in yellow"
+                   width="2560" height="1440" loading="lazy" decoding="async">
             </a>
             <div class="frame-scan" aria-hidden="true"></div>
           </div>
@@ -505,10 +556,171 @@
       </div>
 
       <p class="premium-note reveal">
-        Every AI feature runs on your own hardware via WebGPU — the only network access is the
-        one-time model download. The AI pack is unlocked by a premium license — a monthly plan
-        with a 7-day free trial, or a one-time lifetime purchase; the browser itself stays free
-        and open source.
+        Every AI feature runs on your own hardware via WebGPU after a one-time model download.
+        The AI pack — plus Albums, Lenses, Image Compare and LoRA captioning — is unlocked by a
+        premium license: a monthly plan with a 7-day free trial, or a one-time lifetime purchase.
+        The browser itself stays free and open source.
+      </p>
+    </section>
+
+    <!-- ══════════ COLLECTIONS & COMPARE ══════════ -->
+    <section class="section collections" id="collections">
+      <div class="section-head reveal">
+        <p class="eyebrow">COLLECTIONS &amp; COMPARE</p>
+        <h2 class="section-title">Organize, compare<br><span class="grad-text">and train.</span></h2>
+        <p class="section-sub">
+          Albums, Lenses, Image Compare and the LoRA caption generator round out the premium
+          toolkit — curated collections, automatic concept matching, wipe-between-renders
+          comparison and training-ready captions. Everything stays on your machine.
+        </p>
+      </div>
+
+      <!-- Albums -->
+      <div class="about-grid ai-block">
+        <div class="about-visual reveal" data-parallax="0.05">
+          <div class="media-frame frame-fit">
+            <a class="lightbox-trigger" href="assets/albums-overview.webp" data-cap="Albums — hand-picked collections with live collage covers" aria-label="Open the Albums screenshot in a lightbox">
+              <img src="assets/albums-overview.webp"
+                   alt="SilkStack Albums tab showing hand-picked photo collections as cover collages with their photo counts"
+                   width="2560" height="1380" loading="lazy" decoding="async">
+            </a>
+            <div class="frame-scan" aria-hidden="true"></div>
+          </div>
+          <div class="float-chip chip-a">🖼️ Live collage covers</div>
+          <div class="float-chip chip-c">📂 Opens in its own window</div>
+        </div>
+
+        <div class="about-copy reveal">
+          <h3>Albums — <span class="grad-text">your own collections</span></h3>
+          <p>
+            The Albums tab is for the collections search cannot make for you: favourite shots, a
+            themed category, or a clean, hand-picked batch for LoRA training. Every album wears a
+            live collage of its photos, and opening one gives you the Library's justified grid and
+            full selection model.
+          </p>
+          <ul class="about-list">
+            <li><span class="li-marker">◈</span> Create an album, then add photos from its own picker or from any selection in the library with <strong>Add to Album</strong></li>
+            <li><span class="li-marker">◈</span> <strong>Search and sort inside Albums</strong> — albums by name, photos by their metadata; newest, oldest, A–Z, Z–A or random</li>
+            <li><span class="li-marker">◈</span> In the viewer, Tags becomes <strong>Tags &amp; Albums</strong>: see every album a photo belongs to, add or remove it without leaving the picture</li>
+            <li><span class="li-marker">◈</span> Stacking works inside albums, and any album <strong>opens in its own window</strong> with the full right-click menu</li>
+            <li><span class="li-marker">◈</span> Photos are referenced, never copied — removing a photo or deleting the album leaves every file on disk untouched</li>
+            <li><span class="li-marker">◈</span> Disconnected drives are respected: shown in an album only while the drive is connected, with membership kept</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Lenses -->
+      <div class="about-grid ai-block">
+        <div class="about-copy reveal">
+          <h3>Lenses — <span class="grad-text">collections that follow a concept</span></h3>
+          <p>
+            A Lens is defined by a name and a free-text concept — <em>neon-lit cyberpunk city</em>,
+            <em>golden hour portrait</em>, <em>snowy mountain landscape</em> — and fills itself
+            from the same local semantic index that powers search. Matching runs on text, not
+            pixels: it reads each photo's prompt, tags and AI auto-tags, so no cloud service and
+            no upload ever enters the picture.
+          </p>
+          <ul class="about-list">
+            <li><span class="li-marker">◈</span> Three strengths — <strong>Precise</strong>, <strong>Balanced</strong> and <strong>Broad</strong>; edit the concept or strength to re-match, or hit <strong>Recompute</strong></li>
+            <li><span class="li-marker">◈</span> <strong>Automatic membership</strong>: existing photos match on creation, new photos join as they finish semantic indexing, and re-indexed photos are checked again</li>
+            <li><span class="li-marker">◈</span> <strong>Remove a photo and it stays out</strong> — exclusions survive re-indexing, Recompute and concept edits, and can be restored any time from the removed list</li>
+            <li><span class="li-marker">◈</span> <strong>Relevance sort</strong> orders a Lens by match score; stacking works inside Lenses, and a Lens opens in its own window</li>
+            <li><span class="li-marker">◈</span> Created while AI features are off? The Lens is saved, shows <em>Waiting for AI features</em>, and fills in once AI is switched on</li>
+            <li><span class="li-marker">◈</span> Separate from Albums — its own local database and tab; concept text is stored on your machine</li>
+          </ul>
+        </div>
+
+        <div class="about-visual reveal" data-parallax="0.05">
+          <div class="media-frame frame-fit">
+            <a class="lightbox-trigger" href="assets/lens.webp" data-cap="Lenses — automatic concept collections that fill themselves from the semantic index" aria-label="Open the Lenses screenshot in a lightbox">
+              <img src="assets/lens.webp"
+                   alt="SilkStack Lenses tab showing a Creatures lens filled automatically with matching owl, fox, rabbit and lion images"
+                   width="2560" height="1440" loading="lazy" decoding="async">
+            </a>
+            <div class="frame-scan" aria-hidden="true"></div>
+          </div>
+          <div class="float-chip chip-a">✨ Fills itself as you index</div>
+          <div class="float-chip chip-c">🚫 Removed photos stay out</div>
+        </div>
+      </div>
+
+      <!-- Image Compare -->
+      <div class="about-grid ai-block">
+        <div class="about-visual reveal" data-parallax="0.05">
+          <div class="media-pair">
+            <div class="media-frame frame-fit">
+              <a class="lightbox-trigger" href="assets/compare-overlay-full.webp" data-cap="Image Compare — overlay wipe, drag the split line across the picture" aria-label="Open the overlay compare screenshot in a lightbox">
+                <img src="assets/compare-overlay-full.webp"
+                     alt="SilkStack Image Compare in overlay wipe mode, with a vertical split line wiping one rendering over the other"
+                     width="981" height="1381" loading="lazy" decoding="async">
+              </a>
+            </div>
+            <div class="media-frame frame-fit">
+              <a class="lightbox-trigger" href="assets/compare-side-by-side-full.webp" data-cap="Image Compare — side by side, both panes share the same zoom and pan" aria-label="Open the side-by-side compare screenshot in a lightbox">
+                <img src="assets/compare-side-by-side-full.webp"
+                     alt="SilkStack Image Compare in side-by-side mode, showing two renders of the same shape in shared-zoom panes"
+                     width="1482" height="1381" loading="lazy" decoding="async">
+              </a>
+            </div>
+          </div>
+          <div class="float-chip chip-a">⇄ Overlay wipe</div>
+          <div class="float-chip chip-c">🔍 Shared zoom &amp; pan</div>
+        </div>
+
+        <div class="about-copy reveal">
+          <h3>Image Compare — <span class="grad-text">wipe between two renders</span></h3>
+          <p>
+            Select exactly two images that share an aspect ratio and a <strong>Compare</strong>
+            button appears in the selection toolbar. It opens a separate window compacted to the
+            picture, with a split line you drag across the image — the right-hand render wipes
+            over the left, so a pose tweak, a LoRA's effect or an upscale against its source is
+            visible in place.
+          </p>
+          <ul class="about-list">
+            <li><span class="li-marker">◈</span> <strong>Overlay wipe or side by side</strong> — the footer's layout toggle switches between them, and both panes share the same zoom and pan</li>
+            <li><span class="li-marker">◈</span> <strong>Zoom both at once</strong> with the wheel or the footer's − / + controls; the window grows with the zoom so the whole picture stays in sync</li>
+            <li><span class="li-marker">◈</span> Offered only for two stills of the same shape (within a 1% ratio tolerance), so the overlay always lines up</li>
+            <li><span class="li-marker">◈</span> The window opens sized to the picture at 1× — or to the display's fit for a larger file — instead of as an empty frame</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- LoRA caption generator -->
+      <div class="about-grid ai-block">
+        <div class="about-copy reveal">
+          <h3>LoRA caption generator — <span class="grad-text">from album to training set</span></h3>
+          <p>
+            Turn any album into a LoRA training dataset. A local vision model — Gemma 4 E2B,
+            Phi-3.5 Vision or a Qwen3.5 VL build — reads each photo and writes a caption, running
+            on your own GPU through WebGPU. Captions are editable in place and save automatically,
+            so you keep exactly the description you want.
+          </p>
+          <ul class="about-list">
+            <li><span class="li-marker">◈</span> Generate captions for the album in one pass, then <strong>edit, regenerate or clear</strong> any photo's caption individually</li>
+            <li><span class="li-marker">◈</span> Optional <strong>trigger word</strong> prefixes every exported caption — stored captions stay as you wrote them</li>
+            <li><span class="li-marker">◈</span> <strong>Export LoRA dataset</strong> copies the captioned photos and writes a matching <code>.txt</code> caption file beside each — the standard LoRA-trainer layout</li>
+            <li><span class="li-marker">◈</span> Pick the caption model in <strong>Settings → AI Intelligence</strong>; it downloads once, then runs offline</li>
+          </ul>
+        </div>
+
+        <div class="about-visual reveal" data-parallax="0.05">
+          <div class="media-frame frame-fit">
+            <a class="lightbox-trigger" href="assets/lora-captions.webp" data-cap="LoRA caption generator — caption every photo in an album, then export the dataset" aria-label="Open the LoRA caption generator screenshot in a lightbox">
+              <img src="assets/lora-captions.webp"
+                   alt="SilkStack LoRA captions dialog for an album, showing an editable caption for each photo, a trigger word field, a caption model selector and an Export LoRA dataset button"
+                   width="1296" height="1198" loading="lazy" decoding="async">
+            </a>
+            <div class="frame-scan" aria-hidden="true"></div>
+          </div>
+          <div class="float-chip chip-a">✍️ Editable captions</div>
+          <div class="float-chip chip-c">📄 Photo + .txt export</div>
+        </div>
+      </div>
+
+      <p class="premium-note reveal">
+        Albums, Lenses, Image Compare and LoRA captioning are unlocked by the same premium license
+        — a monthly plan with a 7-day free trial, or a one-time lifetime purchase. Albums, lenses
+        and captions are stored locally on your machine.
       </p>
     </section>
 
@@ -527,26 +739,38 @@
           <span class="fb-live"><span class="pulse-dot"></span> LIVE</span>
         </div>
         <div class="frame-screen">
-          <a class="lightbox-trigger" href="assets/screenshot-imagemodal.webp" data-cap="The detail view — full image with the prompt metadata panel" aria-label="Open screenshot in a lightbox">
-            <img src="assets/screenshot-imagemodal.webp"
-                 alt="SilkStack image viewer showing a full-size AI-generated image next to its prompt and model metadata panel"
-                 width="1280" height="720" loading="lazy">
+          <a class="lightbox-trigger" href="assets/at-a-glance.webp" data-cap="The SilkStack window at a glance — every surface a click or a switch away" aria-label="Open the annotated overview screenshot in a lightbox">
+            <img src="assets/at-a-glance.webp"
+                 alt="SilkStack Image Browser main window with callouts for the Library, Stacks, Albums, Lenses and Models tabs, sidebar folders, similarity stacks, semantic search and the AI toggle"
+                 width="2560" height="1440" loading="lazy">
           </a>
         </div>
       </div>
 
       <div class="shot-strip reveal">
-        <a href="assets/screenshot-hero-grid.webp" class="shot lightbox-trigger" data-cap="The grid" aria-label="Open grid screenshot in a lightbox">
-          <img src="assets/screenshot-hero-grid.webp" alt="SilkStack image browser showing a thumbnail grid of ComfyUI-generated images" loading="lazy" width="640" height="400">
-          <span class="shot-cap">The grid</span>
+        <a href="assets/dark-mode.webp" class="shot lightbox-trigger" data-cap="Dark mode — file names shown on every card" aria-label="Open the dark mode screenshot in a lightbox">
+          <img src="assets/dark-mode.webp" alt="SilkStack library grid in dark theme with file names shown on each card" loading="lazy" width="2560" height="1440">
+          <span class="shot-cap">Dark mode</span>
         </a>
-        <a href="assets/screenshot-gallery.webp" class="shot lightbox-trigger" data-cap="The library" aria-label="Open gallery screenshot in a lightbox">
-          <img src="assets/screenshot-gallery.webp" alt="SilkStack local image gallery view of an AI art library" loading="lazy" width="640" height="400">
-          <span class="shot-cap">The library</span>
+        <a href="assets/light-mode-sidebar-closed.webp" class="shot lightbox-trigger" data-cap="Light mode — the filters sidebar folded into an icon rail" aria-label="Open the light mode screenshot in a lightbox">
+          <img src="assets/light-mode-sidebar-closed.webp" alt="SilkStack library grid in light theme with the filters sidebar collapsed to an icon rail" loading="lazy" width="2560" height="1440">
+          <span class="shot-cap">Light mode</span>
         </a>
-        <a href="assets/screenshot-imagemodal.webp" class="shot lightbox-trigger" data-cap="The detail view" aria-label="Open image detail screenshot in a lightbox">
-          <img src="assets/screenshot-imagemodal.webp" alt="SilkStack image viewer detail view with the prompt panel open" loading="lazy" width="640" height="400">
-          <span class="shot-cap">The detail view</span>
+        <a href="assets/library-filtered-base-model.webp" class="shot lightbox-trigger" data-cap="Filtered by base model — the Krea 2 chip narrows the library" aria-label="Open the base model filter screenshot in a lightbox">
+          <img src="assets/library-filtered-base-model.webp" alt="SilkStack library filtered by base model Krea 2, with a filter chip and the narrowed result count in the footer" loading="lazy" width="2560" height="1380">
+          <span class="shot-cap">Base model filter</span>
+        </a>
+        <a href="assets/stack-view-grouped.webp" class="shot lightbox-trigger" data-cap="Stack view — group a stack's variations by Prompt, Model or Loras" aria-label="Open the stack view screenshot in a lightbox">
+          <img src="assets/stack-view-grouped.webp" alt="SilkStack stack view with similar generations grouped by model" loading="lazy" width="2560" height="1440">
+          <span class="shot-cap">Stack view</span>
+        </a>
+        <a href="assets/compact-window-mode.webp" class="shot lightbox-trigger" data-cap="Compact window mode — nothing but the image" aria-label="Open the compact window screenshot in a lightbox">
+          <img src="assets/compact-window-mode.webp" alt="SilkStack compact window mode showing a single AI-generated image on the desktop" loading="lazy" width="2560" height="1440">
+          <span class="shot-cap">Compact window</span>
+        </a>
+        <a href="assets/album-museum-art.webp" class="shot lightbox-trigger" data-cap="An album opened — Museum Art" aria-label="Open the album screenshot in a lightbox">
+          <img src="assets/album-museum-art.webp" alt="SilkStack album Museum Art opened, showing its photos in the same justified grid as the library" loading="lazy" width="2560" height="1440">
+          <span class="shot-cap">Album opened</span>
         </a>
       </div>
 
@@ -560,7 +784,7 @@
       <div class="section-head reveal">
         <p class="eyebrow">PREMIUM</p>
         <h2 class="section-title">Free forever.<br><span class="grad-text">Premium when you want magic.</span></h2>
-        <p class="section-sub">The entire browser is open source and free. Premium adds the local AI that searches, tags and stacks your library — on your own GPU.</p>
+        <p class="section-sub">The entire browser is open source and free. Premium adds the local AI that searches, tags and stacks your library — plus Albums, Lenses, Image Compare and LoRA captioning — on your own GPU.</p>
       </div>
 
       <div class="plans">
@@ -572,11 +796,13 @@
           <p class="plan-price"><span class="price-num">$0</span><span class="price-per">/ forever · MPL-2.0</span></p>
           <ul class="plan-feats">
             <li>Universal metadata parsing (11+ tools)</li>
-            <li>Adaptive grid &amp; smooth scrolling</li>
+            <li>Adaptive grid, smooth scrolling &amp; hover previews</li>
             <li>Auto-watch folders, live indexing</li>
-            <li>Search, filters &amp; aspect-ratio views</li>
+            <li>Search, filters, base-model column &amp; megapixel slider</li>
+            <li>Zoom, minimap, Ctrl+F in-prompt search &amp; compact window</li>
+            <li>Light, Dark &amp; System themes, collapsible sidebar</li>
             <li>Drag &amp; drop back to ComfyUI</li>
-            <li>Video &amp; GIF support, themes, command palette</li>
+            <li>Video &amp; GIF support, removable drives, command palette</li>
           </ul>
           <a href="https://github.com/skkut/SilkStack-Image-Browser/releases" class="btn btn-glass plan-btn" target="_blank" rel="noopener">Download free</a>
         </article>
@@ -586,22 +812,25 @@
           <div class="plan-glow" aria-hidden="true"></div>
           <span class="plan-badge">✦ AI-POWERED</span>
           <h3 class="plan-name">Premium</h3>
-          <p class="plan-desc">Local AI that searches, tags and stacks your library for you.</p>
+          <p class="plan-desc">Local AI that searches, tags and stacks your library — plus tools to curate, compare and caption it.</p>
           <p class="plan-price"><span class="price-num">Monthly</span><span class="price-per">or lifetime · 7-day free trial</span></p>
           <ul class="plan-feats">
             <li><em>Semantic search</em> — find images by meaning, across languages, merged with your keyword results</li>
             <li><em>AI auto-tagging</em> — a local LLM writes up to 15 searchable tags per image, and resumes when interrupted</li>
             <li><em>Similarity stacks</em> — vector grouping by Prompt, Model or Loras, with prompt variation highlighting</li>
-            <li><em>Models you choose</em> — Qwen3-Embedding 0.6B / 4B / 8B, or lighter Arctic Embed M / S</li>
+            <li><em>Albums</em> — hand-picked collections with live collage covers, search, sorting and their own windows</li>
+            <li><em>Lenses</em> — concept collections that fill themselves from the semantic index, with remove &amp; restore</li>
+            <li><em>Image Compare</em> — overlay wipe or side-by-side panes with shared zoom and pan</li>
+            <li><em>LoRA caption generator</em> — caption an album with a local vision model and export photos with matching .txt files</li>
+            <li><em>Models you choose</em> — Qwen3-Embedding 0.6B / 4B / 8B, Arctic Embed M / S, and vision models for captions</li>
             <li><em>Master AI toggle</em> — one switch for model loading, semantic search and auto-tagging</li>
             <li><em>Full VRAM control</em> — footer pill with declared VRAM and Eject, per-model delete in Settings</li>
-            <li>Rule-based fallback for any hardware</li>
           </ul>
           <a href="https://silkstackbrowser.gumroad.com/" class="btn btn-primary plan-btn" target="_blank" rel="noopener">Get a license <span class="btn-arrow">→</span></a>
         </article>
       </div>
 
-      <p class="premium-note reveal">Subscribe monthly with a 7-day free trial, or buy a lifetime license once. Premium features run 100% offline on your own hardware — nothing leaves your machine.</p>
+      <p class="premium-note reveal">Subscribe monthly with a 7-day free trial, or buy a lifetime license once. Premium features run on your own hardware — nothing from your library leaves your machine.</p>
     </section>
 
     <!-- ══════════ SUPPORT ══════════ -->
@@ -641,7 +870,7 @@
           <img class="brand-mark" src="assets/silkstack-128.png" alt="" width="30" height="30">
           <span class="brand-name">SILK<span class="brand-accent">STACK</span></span>
         </a>
-        <p class="footer-tag">The free local image viewer and organizer for AI-generated art. Runs on Windows, macOS and Linux with on-device AI search, tagging and stacking.</p>
+        <p class="footer-tag">The free local image viewer and organizer for AI-generated art. Runs on Windows, macOS and Linux with on-device AI search, tagging, stacking, albums, lenses and image compare.</p>
         <p class="footer-privacy">Make it yours</p>
         <p class="footer-copy">© 2026 - skkut - SilkStack Image Browser ·  Built with AI &amp; vibe coding · MPL-2.0</p>
       </div>
@@ -649,6 +878,7 @@
         <h4>Product</h4>
         <a href="#features">Features</a>
         <a href="#ai">AI features</a>
+        <a href="#collections">Collections</a>
         <a href="#premium">Premium</a>
         <a href="#showcase">Showcase</a>
         <a href="https://github.com/skkut/SilkStack-Image-Browser/releases" target="_blank" rel="noopener">Releases</a>

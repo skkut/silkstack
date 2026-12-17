@@ -188,7 +188,7 @@ button { font-family: inherit; }
      the brand against the first link; a column-gap is a floor it can't pass */
   column-gap: 18px;
 }
-.brand { display: inline-flex; align-items: center; gap: 10px; }
+.brand { display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; }
 .brand-mark { width: 30px; height: 30px; border-radius: 8px; filter: drop-shadow(0 0 8px rgba(2, 132, 199, 0.45)); }
 .brand-name {
   font-family: var(--font-display); font-weight: 800; font-size: 16.5px;
@@ -196,7 +196,7 @@ button { font-family: inherit; }
 }
 .brand-accent { background: var(--grad-main); -webkit-background-clip: text; background-clip: text; color: transparent; }
 
-.nav-links { display: flex; gap: 34px; }
+.nav-links { display: flex; gap: 18px; }
 .nav-link {
   font-size: 14.5px; font-weight: 500; color: var(--text-dim);
   letter-spacing: 0.08em; text-transform: uppercase;
@@ -594,6 +594,22 @@ button { font-family: inherit; }
   color: var(--cyan-soft); text-shadow: 0 0 10px rgba(2, 132, 199, 0.5); font-size: 12px;
 }
 .about-list li strong { color: var(--text); font-weight: 500; }
+.about-list code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.9em;
+  padding: 1px 6px;
+  border-radius: 6px;
+  background: rgba(2, 132, 199, 0.1);
+  color: var(--text);
+}
+
+/* Paired screenshots side by side (e.g. compare overlay + side-by-side) */
+.media-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  align-items: start;
+}
 
 .about-stats {
   margin-top: 28px;
@@ -662,6 +678,9 @@ button { font-family: inherit; }
 .tilt-card:nth-child(4) .card-icon { color: var(--lime); box-shadow: inset 0 0 18px rgba(63, 98, 18, 0.1); }
 .tilt-card:nth-child(5) .card-icon { color: var(--cyan-soft); }
 .tilt-card:nth-child(6) .card-icon { color: var(--violet-soft); }
+.tilt-card:nth-child(7) .card-icon { color: var(--magenta); box-shadow: inset 0 0 18px rgba(219, 39, 119, 0.1); }
+.tilt-card:nth-child(8) .card-icon { color: var(--lime); }
+.tilt-card:nth-child(9) .card-icon { color: var(--cyan-soft); box-shadow: inset 0 0 18px rgba(2, 132, 199, 0.08); }
 
 .tilt-card h3 {
   font-family: var(--font-display);
@@ -1045,26 +1064,24 @@ button { font-family: inherit; }
   .about-grid { gap: 44px; }
 }
 
-/* The full nav (brand + 6 links + 3 buttons) needs ~1160px of viewport before
-   it stops clipping — narrower than that and the CTA row ran off the right
-   edge, cutting "Purchase license" in half. So below that width the redundant
-   GitHub button goes first (it also lives in the footer and in Support) and
-   the link gaps tighten, which is enough to keep the two real CTAs. */
-@media (max-width: 1154px) {
+/* The full nav (brand + 7 links + 3 buttons) fits inside the 1240px bar at
+   the 18px link gap; narrower than ~1240px and it stops fitting, so the
+   redundant GitHub button goes first (it also lives in the footer and in
+   Support), which is enough to keep the two real CTAs. */
+@media (max-width: 1240px) {
   .nav-cta .btn-ghost { display: none; }
-  .nav-links { gap: 26px; }
 }
 
-/* With the buttons unable to wrap, the trimmed nav needs ~1024px before it
-   fits inside the padding, so below that the links fold into the hamburger
+/* With the buttons unable to wrap, the trimmed nav still needs ~1140px before
+   it fits inside the padding, so below that the links fold into the hamburger
    menu instead of running off the edge. */
-@media (max-width: 1023px) {
+@media (max-width: 1150px) {
   .nav-links, .nav-cta { display: none; }
   .hamburger { display: flex; }
   /* The trust row is four separate flex items, so any wrap strands a "·" at
      the end of a line — the separator can't know it's now trailing. The row
-     only fits on one line from 1024px up, so below that the dots go and the
-     items are told apart by the 12px flex gap alone. */
+     only fits on one line at full desktop width, so below the fold point the
+     dots go and the items are told apart by the 12px flex gap alone. */
   .trust-sep { display: none; }
 }
 
@@ -1088,7 +1105,7 @@ button { font-family: inherit; }
 }
 
 @media (max-width: 560px) {
-  .features-grid, .plans, .shot-strip, .footer-grid { grid-template-columns: 1fr; }
+  .features-grid, .plans, .shot-strip, .footer-grid, .media-pair { grid-template-columns: 1fr; }
   .hero-cta .btn, .issue-actions .btn { width: 100%; }
   .issue-card { padding: 24px 22px; }
   .about-stats { gap: 26px; }

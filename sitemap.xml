@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  One page, six screenshots. The image: entries are Google's image-sitemap
+  One page, eleven screenshots. The image: entries are Google's image-sitemap
   extension: they give each screenshot a keyword-bearing title and caption so
   the app UI can surface in Google Images for "comfyui image viewer" and
   similar screenshot-seeking queries. Keep every <image:loc> pointing at a file
@@ -10,38 +10,68 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://skkut.github.io/silkstack/</loc>
-    <lastmod>2026-10-02</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
 
     <image:image>
-      <image:loc>https://skkut.github.io/silkstack/assets/screenshot-hero-grid.webp</image:loc>
+      <image:loc>https://skkut.github.io/silkstack/assets/library.webp</image:loc>
       <image:title>SilkStack image browser — thumbnail grid of ComfyUI-generated images</image:title>
-      <image:caption>An adaptive thumbnail grid of AI-generated images, each with its prompt, model and seed already parsed.</image:caption>
+      <image:caption>An adaptive thumbnail grid of AI-generated images, each with its prompt, model and seed already parsed, grouped into similarity stacks.</image:caption>
     </image:image>
 
     <image:image>
-      <image:loc>https://skkut.github.io/silkstack/assets/screenshot-gallery.webp</image:loc>
-      <image:title>SilkStack local image gallery for AI art</image:title>
-      <image:caption>A local image gallery and organizer showing an AI art library with folders, tags and collections.</image:caption>
+      <image:loc>https://skkut.github.io/silkstack/assets/at-a-glance.webp</image:loc>
+      <image:title>SilkStack Image Browser window at a glance</image:title>
+      <image:caption>The main window with callouts for Library, Stacks, Albums, Lenses and Models tabs, sidebar folders, semantic search and local AI models.</image:caption>
     </image:image>
 
     <image:image>
-      <image:loc>https://skkut.github.io/silkstack/assets/screenshot-imagemodal.webp</image:loc>
-      <image:title>SilkStack image viewer with the prompt metadata panel</image:title>
-      <image:caption>The full-size image viewer, with the prompt, negative prompt, model, sampler and seed panel open.</image:caption>
+      <image:loc>https://skkut.github.io/silkstack/assets/light-mode-sidebar-open.webp</image:loc>
+      <image:title>SilkStack local image gallery in light mode with filters</image:title>
+      <image:caption>A local image gallery in light mode, with folders, megapixels, models, base models, LoRAs and schedulers in the filters sidebar.</image:caption>
     </image:image>
 
     <image:image>
-      <image:loc>https://skkut.github.io/silkstack/assets/ai-semantic-search.jpg</image:loc>
+      <image:loc>https://skkut.github.io/silkstack/assets/dark-mode.webp</image:loc>
+      <image:title>SilkStack AI image viewer in dark mode</image:title>
+      <image:caption>The AI image viewer in dark mode, with file names shown on every card and stack badges on similar generations.</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://skkut.github.io/silkstack/assets/semantic-search.webp</image:loc>
       <image:title>Local semantic search for AI images in SilkStack</image:title>
-      <image:caption>On-device semantic search finding AI-generated images by meaning instead of exact keywords.</image:caption>
+      <image:caption>On-device semantic search finding AI-generated images by meaning instead of exact keywords, with relevance sorting.</image:caption>
     </image:image>
 
     <image:image>
-      <image:loc>https://skkut.github.io/silkstack/assets/ai-similarity-stacks.jpg</image:loc>
+      <image:loc>https://skkut.github.io/silkstack/assets/stack-view-highlight.webp</image:loc>
       <image:title>Similarity stacks grouping near-duplicate AI generations</image:title>
       <image:caption>Similarity stacks grouping near-identical generations, highlighting the prompt words that differ.</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://skkut.github.io/silkstack/assets/albums-overview.webp</image:loc>
+      <image:title>Albums in SilkStack — photo collections with collage covers</image:title>
+      <image:caption>Hand-picked albums shown as live collage covers with photo counts in a local image organizer.</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://skkut.github.io/silkstack/assets/lens.webp</image:loc>
+      <image:title>Lenses — automatic concept collections in SilkStack</image:title>
+      <image:caption>A Creatures Lens filled automatically from the local semantic index as photos are indexed.</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://skkut.github.io/silkstack/assets/compare-side-by-side-full.webp</image:loc>
+      <image:title>Image Compare — side-by-side AI image comparison in SilkStack</image:title>
+      <image:caption>Two renders of the same shape compared side by side with shared zoom and pan.</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://skkut.github.io/silkstack/assets/lora-captions.webp</image:loc>
+      <image:title>LoRA caption generator in SilkStack</image:title>
+      <image:caption>An album captioned by a local vision model, with editable captions and export as photos plus matching .txt caption files.</image:caption>
     </image:image>
 
     <image:image>

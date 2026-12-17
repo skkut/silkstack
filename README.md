@@ -10,9 +10,10 @@ Deployed automatically to **https://skkut.github.io/silkstack** from the `main` 
 |-------------|------------------------------------------------------------|
 | Hero        | Particle network, typed headline, holographic desktop-window mockup, scrolling marquee strip |
 | About       | Real product story, stats counters, parallax screenshot with floating chips |
-| Features    | 6 interactive 3D-tilt cards (real features from the README/docs) |
+| Features    | 9 interactive 3D-tilt cards (real features from the README/docs) |
 | AI          | Semantic search / auto-tagging / similarity stacks cards, annotated AI screenshots, model + VRAM control, AI stats |
-| Showcase    | Real app screenshots in a terminal frame + screenshot strip |
+| Collections | Albums, Lenses, Image Compare and the LoRA caption generator — alternating copy + screenshot blocks |
+| Showcase    | Real app screenshots in a terminal frame + 6-shot screenshot strip |
 | Premium     | Community (free, MPL-2.0) vs Premium (monthly subscription with 7-day trial, or one-time lifetime license) |
 | Support     | Single call to action: open an issue on GitHub (no contact form) |
 
@@ -21,7 +22,7 @@ Deployed automatically to **https://skkut.github.io/silkstack** from the `main` 
 - `index.html` — page structure and copy, plus a `SoftwareApplication` `application/ld+json` block
 - `style.css` — futuristic theme (deep space + neon cyan/violet/magenta)
 - `script.js` — vanilla JS interactions (particles, tilt, typing, counters, accordion…)
-- `assets/` — real screenshots from the app repo (`docs/screenshot-*.webp`, `docs/*.jpg`) and the app icon
+- `assets/` — real screenshots from the app repo (`docs/screenshots/*.webp`, `docs/Manage-AI-Models-Settings.jpg` copied as `ai-model-management.jpg`), `og-preview.jpg` for social cards, and the app icon
 
 ## SEO
 
@@ -30,7 +31,7 @@ Deployed automatically to **https://skkut.github.io/silkstack** from the `main` 
   screenshots). There is deliberately no `FAQPage` — Google requires FAQ markup to mirror
   visible Q&A, and the page has no FAQ section, so the block was removed with it.
 - `sitemap.xml` `lastmod` should be bumped whenever the page copy changes; it is referenced
-  from `robots.txt`. The six `<image:image>` entries are Google's image-sitemap extension:
+  from `robots.txt`. The eleven `<image:image>` entries are Google's image-sitemap extension:
   each screenshot gets its own title and caption so the app UI can surface in Google Images.
   Every `<image:loc>` must point at a file the page actually references.
 - Every `<img>` carries a descriptive `alt` plus `width`/`height` (avoids layout shift on mobile).
@@ -68,11 +69,16 @@ searches), `semantic search`, `auto-tagging`, `similarity stacks`, `duplicate`, 
 ## Customising
 
 - **Product copy** — edit `index.html`; content is sourced from the app's README and `docs/`.
-  The AI section describes v2.3.0 (semantic search, LLM auto-tagging, similarity stacks,
-  master AI toggle, model/VRAM management) — refresh it when those change.
-- **Screenshots** — `assets/` holds the current ones; regenerate them from `SilkStack-Image-Browser/docs/` when the app changes.
-  The AI shots are copied from the app repo's `docs/*.jpg` (renamed to `ai-*.jpg`); keep the
+  The page describes v2.6.0 (semantic search, LLM auto-tagging, similarity stacks, Albums,
+  Lenses, Image Compare, the LoRA caption generator, base models, viewer & compact mode, and
+  Light/Dark/System themes). Refresh it when those change.
+- **Screenshots** — `assets/` holds the current ones; copy them from
+  `SilkStack-Image-Browser/docs/screenshots/*.webp` when the app changes, and keep the
   `width`/`height` attributes in `index.html` in step with the real pixel sizes.
+  `assets/og-preview.jpg` is the social-card image (a 1600×900 JPEG of `library.webp`,
+  because webp support in social crawlers is inconsistent); regenerate it when the hero
+  screenshot changes. `assets/ai-model-management.jpg` is the app repo's
+  `docs/Manage-AI-Models-Settings.jpg`.
 - **Premium license link** — the three "Purchase license" / "Get a license" buttons point at the Gumroad storefront root (`silkstackbrowser.gumroad.com`), which lists both the monthly subscription (7-day free trial) and the lifetime license. Update them in `index.html` if the storefront URL changes; the direct product links are `silkstackbrowser.gumroad.com/l/gdkbhp` (subscription) and `silkstackbrowser.gumroad.com/l/images` (lifetime).
 - **Hero background** — a canvas particle network only (no video), so the page loads fast; tune its density in `script.js` (particle count formula in section 1).
 - **Support** — deliberately has no contact form and no FAQ: the section points at
